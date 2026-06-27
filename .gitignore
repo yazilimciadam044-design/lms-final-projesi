@@ -1,0 +1,9 @@
+.env
+lms.db
+__pycache__/
+*.pyc
+.streamlit/
+.idea/
+.vscode/
+venv/
+env/
