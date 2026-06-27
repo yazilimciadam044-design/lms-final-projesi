@@ -28,7 +28,7 @@ st.markdown("""
 <style>
     /* Gradient Buttons */
     .stButton > button {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
         color: white !important;
         border: none;
         border-radius: 10px;
@@ -36,33 +36,33 @@ st.markdown("""
         font-weight: 600;
         letter-spacing: 0.5px;
         transition: all 0.3s ease;
-        box-shadow: 0 2px 10px rgba(102, 126, 234, 0.3);
+        box-shadow: 0 2px 10px rgba(56, 189, 248, 0.3);
     }
     .stButton > button:hover {
         transform: translateY(-2px);
-        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+        box-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
         color: white !important;
     }
     /* Sidebar */
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f0c29 100%);
+        background: linear-gradient(180deg, #1e293b 0%, #162032 50%, #0f172a 100%);
     }
     /* Progress bar gradient */
     .stProgress > div > div > div > div {
-        background: linear-gradient(90deg, #667eea, #764ba2);
+        background: linear-gradient(90deg, #38bdf8, #818cf8);
     }
     /* Custom card */
     .custom-card {
-        background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
-        border: 1px solid rgba(102, 126, 234, 0.2);
+        background: linear-gradient(135deg, rgba(56, 189, 248, 0.08) 0%, rgba(129, 140, 248, 0.08) 100%);
+        border: 1px solid rgba(56, 189, 248, 0.2);
         border-radius: 14px;
         padding: 1.2rem 1.5rem;
         margin: 0.5rem 0;
     }
     /* Stat card */
     .stat-card {
-        background: linear-gradient(135deg, rgba(102, 126, 234, 0.12) 0%, rgba(118, 75, 162, 0.12) 100%);
-        border: 1px solid rgba(102, 126, 234, 0.25);
+        background: linear-gradient(135deg, rgba(56, 189, 248, 0.12) 0%, rgba(129, 140, 248, 0.12) 100%);
+        border: 1px solid rgba(56, 189, 248, 0.25);
         border-radius: 16px;
         padding: 1.2rem;
         text-align: center;
@@ -74,20 +74,20 @@ st.markdown("""
     .stat-card .stat-icon { font-size: 1.8rem; margin-bottom: 0.3rem; }
     .stat-card .stat-value {
         font-size: 2rem; font-weight: 800; margin: 0;
-        background: linear-gradient(135deg, #667eea, #764ba2);
+        background: linear-gradient(135deg, #38bdf8, #818cf8);
         -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .stat-card .stat-label { color: #a0a0b0; font-size: 0.85rem; margin: 0.3rem 0 0 0; }
+    .stat-card .stat-label { color: #94a3b8; font-size: 0.85rem; margin: 0.3rem 0 0 0; }
     /* Gradient header */
     .gradient-header {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
         -webkit-background-clip: text; -webkit-text-fill-color: transparent;
         font-size: 2.2rem; font-weight: 800; margin-bottom: 0.5rem;
     }
     /* Gradient divider */
     .gradient-divider {
         height: 2px;
-        background: linear-gradient(90deg, transparent, #667eea, #764ba2, transparent);
+        background: linear-gradient(90deg, transparent, #38bdf8, #818cf8, transparent);
         border: none; margin: 1rem 0;
     }
     /* Notification badge */
